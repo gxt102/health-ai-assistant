@@ -1,0 +1,67 @@
+@"
+# ===== 环境变量 =====
+.env
+.env.local
+.env.*.local
+rag_server/.env
+rag_server/.env.local
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ===== Node / Vue 前端 =====
+rag_app/node_modules/
+rag_app/dist/
+rag_app/.vite/
+rag_app/*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+
+# ===== 日志 =====
+*.log
+logs/
+
+# ===== 数据库 =====
+*.db
+*.sqlite
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+
+# ===== 临时文件 =====
+tmp/
+temp/
+*.tmp
+
+# ===== 上传文件 =====
+uploads/
+uploads/**/*
+
+# ===== 测试文件 =====
+.pytest_cache/
+.coverage
+htmlcov/
+"@ | Out-File -FilePath .gitignore -Encoding utf8
